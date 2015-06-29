@@ -10,7 +10,7 @@ So, in the service of building something to work in that environment, here's wha
 
 3. Everyone will be seated in the round.
 
-4. Once the event is set to begin, two things will happen. The first is that everyone will open the app and "join" the current event. This might happen by scanning a QR code of some kind, or it might just be kind of automatic, based on proximity. The second thing that will happen is that there will have to be some kind of "calibration phase",  wherein the relative positions of all of the participants are ascertained. The specifics of both of these things are unknown.
+4. Once the event is set to begin, two things will happen. The first is that everyone will open the app and "join" the current event. This might happen by scanning a QR code of some kind, or it might just be kind of automatic, based on proximity. The second thing that will happen is that there will have to be some kind of "calibration phase",  wherein the relative positions of all of the participants are ascertained. We're not totally sure how either of these things is going to work.
 
 5. Once everyone has joined the event and their positions are recorded, everyone puts their phones into their Cardboards and enter the virtual space. In the center of the seating round will appear a bonfire-ish moving sculpture. Each audience member will also be represented in virtual space by some kind of avatar. 
 
