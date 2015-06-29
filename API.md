@@ -7,4 +7,4 @@ Based on what we've discussed, the server-side API is going to be pretty simple.
 - Tell the server about any head movements that may have occurred
 - Get the head movements of all of the other participants
 
-#TODO: function signatures, queueing model for events
+//TODO: function signatures, queueing model for events
